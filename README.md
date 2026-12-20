@@ -6,7 +6,7 @@ Zattro — музыкальный плеер для Windows x64 и Arch Linux x8
 
 Запустите `Zattro-Setup-*-win-x64.exe`. При обновлении медиатека и настройки сохраняются в `%LOCALAPPDATA%\Zattro`.
 
-[Скачать Zattro 1.8.0-5 для Arch Linux и CachyOS](https://raw.githubusercontent.com/v33z10/Zattro/main/downloads/zattro-1.8.0-5-x86_64.pkg.tar.zst)
+[Скачать Zattro 1.8.0-5 для Arch Linux и CachyOS](https://github.com/v33z10/Zattro/releases/tag/v1.8.0-5)
 
 Установка Linux-пакета из папки загрузок:
 
