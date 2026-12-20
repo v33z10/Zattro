@@ -1,0 +1,22 @@
+name: Publish Zattro 1.8.0-5 for Linux
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'downloads/zattro-1.8.0-5-x86_64.pkg.tar.zst'
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Publish the Linux package
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v1.8.0-5 'downloads/zattro-1.8.0-5-x86_64.pkg.tar.zst' \
+            --target "$GITHUB_SHA" --latest=false --title "Zattro 1.8.0-5 для Linux" \
+            --notes "Резервные источники обложек YouTube Music и более чёткие миниатюры в медиатеке и плеере. Пакет для Arch Linux и CachyOS x86_64."
